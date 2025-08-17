@@ -1,0 +1,57 @@
+## Archivos de Visual Studio
+.vs/
+.vscode/
+
+## Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+## Archivos generados
+*.exe
+*.dll
+*.pdb
+*.cache
+*.obj
+*.log
+*.vspscc
+*.vssscc
+
+## Configuración de usuario
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Paquetes NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Archivos de dependencias locales
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Archivos de Rider/Resharper
+.idea/
+*.DotSettings.user
+
+## Archivos temporales
+*.tmp
+*.bak
+*.swp
+*.sln.iml
+
+## Archivos de publicación
+.publish/
+publish/

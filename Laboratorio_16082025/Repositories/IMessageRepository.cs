@@ -1,0 +1,12 @@
+using Laboratorio_16082025.Models;
+
+namespace Laboratorio_16082025.Repositories;
+
+public interface IMessageRepository
+{
+    Task<Message> AddMessageAsync(string message);
+    Task<IEnumerable<Message>> GetAllMessagesAsync();
+    Task<Message?> GetMessageByIdAsync(int id);
+    Task<Message?> UpdateMessageAsync(Message message);
+    Task<bool> DeleteMessageAsync(int id);
+}
